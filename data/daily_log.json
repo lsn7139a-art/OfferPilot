@@ -1804,5 +1804,26 @@
       "a9a64340-df17-4a88-a28d-6dd0b4f8c03a",
       "f21b134d-c4e7-496e-8aa0-df4acb2b2184"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T04:59:27.543932+08:00",
+    "position_id": "unitree-cpp-dev",
+    "position_title": "宇树科技・C++开发工程师(J10034)",
+    "question_ids": [
+      "algo-019",
+      "net-002",
+      "embodied-005"
+    ],
+    "question_titles": [
+      "前K个高频元素：返回数组中出现频率前k高的元素",
+      "TCP为什么是三次握手而不是两次？TIME_WAIT状态的作用是什么？",
+      "什么是ROS？ROS1和ROS2的区别？DDS通信和QoS策略？机器人软件的典型分层架构？"
+    ],
+    "task_guids": [
+      "e3c2b280-69a3-418e-aa44-a35d0cc08f34",
+      "84b2f308-963f-4574-bc98-8c5482103e22",
+      "a6e5f03d-ff42-4768-909b-b3cf93e3ead1"
+    ]
   }
 ]
