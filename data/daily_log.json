@@ -1825,5 +1825,26 @@
       "84b2f308-963f-4574-bc98-8c5482103e22",
       "a6e5f03d-ff42-4768-909b-b3cf93e3ead1"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T08:38:04.472974+08:00",
+    "position_id": "baidu-ai-algorithm",
+    "position_title": "百度・AI算法工程师(大模型方向)",
+    "question_ids": [
+      "algo-019",
+      "net-002",
+      "embodied-005"
+    ],
+    "question_titles": [
+      "前K个高频元素：返回数组中出现频率前k高的元素",
+      "TCP为什么是三次握手而不是两次？TIME_WAIT状态的作用是什么？",
+      "什么是ROS？ROS1和ROS2的区别？DDS通信和QoS策略？机器人软件的典型分层架构？"
+    ],
+    "task_guids": [
+      "630acb3e-fbda-4749-a0d9-d955e59614b2",
+      "8ddf2814-2602-4270-beae-4979cadf51db",
+      "9ac76e82-fdce-4d61-aa32-5417c9585564"
+    ]
   }
 ]
