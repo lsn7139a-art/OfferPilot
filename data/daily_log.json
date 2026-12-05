@@ -1846,5 +1846,26 @@
       "8ddf2814-2602-4270-beae-4979cadf51db",
       "9ac76e82-fdce-4d61-aa32-5417c9585564"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T14:59:48.467413+08:00",
+    "position_id": "tencent-backend-cpp",
+    "position_title": "腾讯・后台开发工程师(C++)",
+    "question_ids": [
+      "algo-019",
+      "net-002",
+      "embodied-005"
+    ],
+    "question_titles": [
+      "前K个高频元素：返回数组中出现频率前k高的元素",
+      "TCP为什么是三次握手而不是两次？TIME_WAIT状态的作用是什么？",
+      "什么是ROS？ROS1和ROS2的区别？DDS通信和QoS策略？机器人软件的典型分层架构？"
+    ],
+    "task_guids": [
+      "ef3b7318-71e9-45c9-97e3-c832a0baa0d3",
+      "a217c5cc-3ba5-45c4-8716-57200d69923e",
+      "d5ecf8a1-cd6c-47fb-a4dc-b9fe36d5c5c2"
+    ]
   }
 ]
