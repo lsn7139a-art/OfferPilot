@@ -1867,5 +1867,26 @@
       "a217c5cc-3ba5-45c4-8716-57200d69923e",
       "d5ecf8a1-cd6c-47fb-a4dc-b9fe36d5c5c2"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T14:50:13.717349+08:00",
+    "position_id": "jd-backend-java",
+    "position_title": "京东・后端开发工程师(Java)",
+    "question_ids": [
+      "algo-019",
+      "net-002",
+      "embodied-005"
+    ],
+    "question_titles": [
+      "前K个高频元素：返回数组中出现频率前k高的元素",
+      "TCP为什么是三次握手而不是两次？TIME_WAIT状态的作用是什么？",
+      "什么是ROS？ROS1和ROS2的区别？DDS通信和QoS策略？机器人软件的典型分层架构？"
+    ],
+    "task_guids": [
+      "2b86f52c-f2de-4ce2-bc51-7048e8d0efc6",
+      "98890d99-5d48-40c1-936e-d0911c60fa30",
+      "b1320967-4a1a-4099-9609-4224ed34f5ad"
+    ]
   }
 ]
