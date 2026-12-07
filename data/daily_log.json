@@ -1888,5 +1888,26 @@
       "98890d99-5d48-40c1-936e-d0911c60fa30",
       "b1320967-4a1a-4099-9609-4224ed34f5ad"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "timestamp": "2026-12-07T15:21:30.838988+08:00",
+    "position_id": "unitree-java-backend",
+    "position_title": "宇树科技・JAVA后端开发工程师(J10096)",
+    "question_ids": [
+      "algo-019",
+      "net-002",
+      "embodied-005"
+    ],
+    "question_titles": [
+      "前K个高频元素：返回数组中出现频率前k高的元素",
+      "TCP为什么是三次握手而不是两次？TIME_WAIT状态的作用是什么？",
+      "什么是ROS？ROS1和ROS2的区别？DDS通信和QoS策略？机器人软件的典型分层架构？"
+    ],
+    "task_guids": [
+      "801f10f9-10fa-4685-b32d-b08fbf051bec",
+      "f5502087-b321-447b-a73b-656fe0f27f02",
+      "fc150380-ff66-4b42-8757-33d553a2f945"
+    ]
   }
 ]
