@@ -1930,5 +1930,26 @@
       "e0e18844-171b-4c88-a9dc-883fc0be248b",
       "5d3c4ed6-bf23-43e2-adc5-d51f3e6811aa"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T18:40:43.926302+08:00",
+    "position_id": "unitree-ai-infra",
+    "position_title": "宇树科技・AI Infra工程师",
+    "question_ids": [
+      "algo-019",
+      "net-002",
+      "embodied-005"
+    ],
+    "question_titles": [
+      "前K个高频元素：返回数组中出现频率前k高的元素",
+      "TCP为什么是三次握手而不是两次？TIME_WAIT状态的作用是什么？",
+      "什么是ROS？ROS1和ROS2的区别？DDS通信和QoS策略？机器人软件的典型分层架构？"
+    ],
+    "task_guids": [
+      "cc013813-18b1-4c61-87ea-ded407997740",
+      "ae8939fd-1e1c-4411-982e-9a064fcbf7d5",
+      "654003f9-10b7-4843-97cc-1c520ff799d0"
+    ]
   }
 ]
