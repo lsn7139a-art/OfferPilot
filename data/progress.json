@@ -24,7 +24,6 @@
     ]
   },
   "recent_positions": [
-    "bytedance-backend-ai-agent",
     "netease-backend-java",
     "jd-backend-java",
     "baidu-ai-algorithm",
@@ -53,6 +52,7 @@
     "jd-backend-java",
     "unitree-java-backend",
     "bytedance-backend-ai-agent",
-    "unitree-ai-infra"
+    "unitree-ai-infra",
+    "bytedance-backend-douyin"
   ]
 }

@@ -1951,5 +1951,26 @@
       "ae8939fd-1e1c-4411-982e-9a064fcbf7d5",
       "654003f9-10b7-4843-97cc-1c520ff799d0"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10T21:56:27.105358+08:00",
+    "position_id": "bytedance-backend-douyin",
+    "position_title": "字节跳动・后端工程师 - 抖音平台产品",
+    "question_ids": [
+      "algo-019",
+      "net-002",
+      "embodied-005"
+    ],
+    "question_titles": [
+      "前K个高频元素：返回数组中出现频率前k高的元素",
+      "TCP为什么是三次握手而不是两次？TIME_WAIT状态的作用是什么？",
+      "什么是ROS？ROS1和ROS2的区别？DDS通信和QoS策略？机器人软件的典型分层架构？"
+    ],
+    "task_guids": [
+      "adcbe0df-0537-46dc-9377-1e459b44444a",
+      "04462f2e-3773-404f-98f0-9061c46c2be9",
+      "f7bb3b52-704e-49ec-8637-d074c982424e"
+    ]
   }
 ]
