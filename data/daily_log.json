@@ -1972,5 +1972,26 @@
       "04462f2e-3773-404f-98f0-9061c46c2be9",
       "f7bb3b52-704e-49ec-8637-d074c982424e"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T22:29:30.984826+08:00",
+    "position_id": "netease-backend-java",
+    "position_title": "网易・后端开发工程师(Java)",
+    "question_ids": [
+      "algo-019",
+      "net-002",
+      "embodied-005"
+    ],
+    "question_titles": [
+      "前K个高频元素：返回数组中出现频率前k高的元素",
+      "TCP为什么是三次握手而不是两次？TIME_WAIT状态的作用是什么？",
+      "什么是ROS？ROS1和ROS2的区别？DDS通信和QoS策略？机器人软件的典型分层架构？"
+    ],
+    "task_guids": [
+      "177f3462-08ca-43c8-8285-ea7c1fb4723d",
+      "be845e96-6fb8-46b1-8617-fcd02556434a",
+      "e7cb5d35-112d-4377-a511-aabf95599473"
+    ]
   }
 ]
