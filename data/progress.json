@@ -24,7 +24,6 @@
     ]
   },
   "recent_positions": [
-    "baidu-ai-algorithm",
     "unitree-cpp-dev",
     "unitree-ai-infra",
     "tencent-backend-cpp",
@@ -53,6 +52,7 @@
     "unitree-ai-infra",
     "bytedance-backend-douyin",
     "netease-backend-java",
-    "unitree-cpp-dev"
+    "unitree-cpp-dev",
+    "netease-game-cpp"
   ]
 }
