@@ -24,7 +24,6 @@
     ]
   },
   "recent_positions": [
-    "tencent-backend-cpp",
     "unitree-embodied-software",
     "unitree-java-backend",
     "bytedance-backend-douyin",
@@ -53,6 +52,7 @@
     "unitree-cpp-dev",
     "netease-game-cpp",
     "unitree-embodied-software",
-    "unitree-java-backend"
+    "unitree-java-backend",
+    "bytedance-backend-ai-agent"
   ]
 }
