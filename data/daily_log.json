@@ -2098,5 +2098,26 @@
       "9b2eab52-c318-41b2-bf9b-c85b3bea868d",
       "596400dc-779a-476e-8112-c8657cfa854f"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T12:47:30.840266+08:00",
+    "position_id": "baidu-ai-algorithm",
+    "position_title": "百度・AI算法工程师(大模型方向)",
+    "question_ids": [
+      "os-005",
+      "net-007",
+      "db-004"
+    ],
+    "question_titles": [
+      "什么是零拷贝？mmap和sendfile分别如何实现？",
+      "TCP长连接和短连接的区别是什么？HTTP keep-alive如何工作？",
+      "Redis为什么这么快？基于内存、单线程、IO多路复用如何贡献性能？"
+    ],
+    "task_guids": [
+      "252c7331-4579-49d1-8051-467656e95a86",
+      "dc6c70fe-b09d-460e-9178-1fd346f2a2cf",
+      "ac970750-3544-4742-9673-f53513cadcca"
+    ]
   }
 ]
