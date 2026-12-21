@@ -2161,5 +2161,26 @@
       "418ab47b-487c-4f40-9980-d5db85b72c87",
       "c4b3abe5-7f3d-457c-a419-fa7fee6601cf"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T12:53:54.114042+08:00",
+    "position_id": "bytedance-backend-douyin",
+    "position_title": "字节跳动・后端工程师 - 抖音平台产品",
+    "question_ids": [
+      "os-005",
+      "net-007",
+      "db-004"
+    ],
+    "question_titles": [
+      "什么是零拷贝？mmap和sendfile分别如何实现？",
+      "TCP长连接和短连接的区别是什么？HTTP keep-alive如何工作？",
+      "Redis为什么这么快？基于内存、单线程、IO多路复用如何贡献性能？"
+    ],
+    "task_guids": [
+      "89a9747b-1eb0-4d2c-98ed-7bd411a59b46",
+      "32ccee31-a359-44fc-a0d5-7457228b7c95",
+      "9ef27dda-bab8-41b8-8cb5-56837b72d228"
+    ]
   }
 ]
