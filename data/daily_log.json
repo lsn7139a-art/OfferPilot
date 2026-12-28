@@ -2308,5 +2308,26 @@
       "9753b33f-bdab-4835-9730-fd33e512ea54",
       "d5daa924-ea13-4f77-829e-57375385f4d9"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T13:39:36.058020+08:00",
+    "position_id": "xiaomi-backend-python",
+    "position_title": "小米・后端开发工程师(Python/Go)",
+    "question_ids": [
+      "os-005",
+      "net-007",
+      "db-004"
+    ],
+    "question_titles": [
+      "什么是零拷贝？mmap和sendfile分别如何实现？",
+      "TCP长连接和短连接的区别是什么？HTTP keep-alive如何工作？",
+      "Redis为什么这么快？基于内存、单线程、IO多路复用如何贡献性能？"
+    ],
+    "task_guids": [
+      "dc14c7f8-37d4-4641-baf3-4c3dd80e7bea",
+      "ff7f46bc-5885-4fcd-aa16-5693b29acdb5",
+      "c657b41e-9a82-4e02-a4f3-b20b535df4df"
+    ]
   }
 ]
