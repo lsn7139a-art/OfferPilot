@@ -24,7 +24,6 @@
     ]
   },
   "recent_positions": [
-    "unitree-embodied-software",
     "netease-backend-java",
     "unitree-ai-infra",
     "bytedance-backend-douyin",
@@ -53,6 +52,7 @@
     "baidu-ai-algorithm",
     "netease-game-cpp",
     "xiaomi-backend-python",
-    "unitree-ai-infra"
+    "unitree-ai-infra",
+    "jd-backend-java"
   ]
 }
