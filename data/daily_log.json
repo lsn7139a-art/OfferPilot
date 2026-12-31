@@ -2371,5 +2371,26 @@
       "0f989739-da71-4328-8718-d2e8b25c79f8",
       "940e2ed8-388c-49ba-a7f0-989c2cf59138"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T13:46:10.172039+08:00",
+    "position_id": "bytedance-backend-ai-agent",
+    "position_title": "字节跳动・后端研发工程师(AI Agent方向)",
+    "question_ids": [
+      "os-005",
+      "net-007",
+      "db-004"
+    ],
+    "question_titles": [
+      "什么是零拷贝？mmap和sendfile分别如何实现？",
+      "TCP长连接和短连接的区别是什么？HTTP keep-alive如何工作？",
+      "Redis为什么这么快？基于内存、单线程、IO多路复用如何贡献性能？"
+    ],
+    "task_guids": [
+      "f1b93022-f7ed-4976-8f56-71a24158fc29",
+      "ab4a0a48-625c-4fb6-8d0a-d7a2ba3cc576",
+      "4b99225c-1be3-4e9e-9e03-c54c670f95da"
+    ]
   }
 ]
