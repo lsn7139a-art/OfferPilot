@@ -2413,5 +2413,26 @@
       "b4d22379-a06d-4eb0-9170-76df1dca202e",
       "ded1f0c9-31cd-43ba-93fe-361a5a95f2a0"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T13:36:16.923833+08:00",
+    "position_id": "unitree-embodied-software",
+    "position_title": "宇树科技・具身智能软件工程师",
+    "question_ids": [
+      "os-005",
+      "net-007",
+      "db-004"
+    ],
+    "question_titles": [
+      "什么是零拷贝？mmap和sendfile分别如何实现？",
+      "TCP长连接和短连接的区别是什么？HTTP keep-alive如何工作？",
+      "Redis为什么这么快？基于内存、单线程、IO多路复用如何贡献性能？"
+    ],
+    "task_guids": [
+      "aed4371f-4b02-4d60-98bc-4ffac040b816",
+      "f8b0aae6-d33c-44ab-8084-6cb93d12a5c9",
+      "9bdd06cf-fb97-4067-b195-abf8b04a10c2"
+    ]
   }
 ]

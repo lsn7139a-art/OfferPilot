@@ -24,7 +24,6 @@
     ]
   },
   "recent_positions": [
-    "bytedance-backend-douyin",
     "unitree-cpp-dev",
     "baidu-ai-algorithm",
     "tencent-backend-cpp",
@@ -53,6 +52,7 @@
     "unitree-ai-infra",
     "jd-backend-java",
     "bytedance-backend-ai-agent",
-    "tencent-backend-cpp"
+    "tencent-backend-cpp",
+    "unitree-embodied-software"
   ]
 }
